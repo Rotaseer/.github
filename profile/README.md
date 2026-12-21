@@ -19,7 +19,7 @@ Rotaseer works on top of External Secrets Operator, with no access to Secret val
 | --- | --- |
 | [Controller](https://github.com/Rotaseer/Controller) | The sync controller, the API server, the CRDs and the Helm chart |
 | [UI](https://github.com/Rotaseer/UI) | The dashboard and the public demo |
-| [CLI-v2](https://github.com/Rotaseer/CLI-v2) | The `rotaseer` CLI: encrypt files with age, write new secret versions, convert External Secrets Operator manifests |
+| [CLI](https://github.com/Rotaseer/CLI) | The `rotaseer` CLI: encrypt files with age, write new secret versions, convert External Secrets Operator manifests |
 
 Install:
 
