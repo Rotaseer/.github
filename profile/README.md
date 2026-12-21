@@ -13,7 +13,7 @@
   <a href="https://github.com/Rotaseer/Controller#quick-start">Quick start</a>
 </p>
 
-Rotaseer syncs secrets from AWS Secrets Manager, Azure Key Vault, HashiCorp Vault and Google Secret Manager into Kubernetes. For each credential it shows which workloads read it, gives an ordered rotation plan, and grades every consumer from A to D on proof that it runs the new version. The old version is retired only when every consumer is proven. Secret values never reach the dashboard, status, events or logs.
+Rotaseer works on top of External Secrets Operator, with no access to Secret values, or replaces it and syncs secrets from AWS Secrets Manager, Azure Key Vault, HashiCorp Vault and Google Secret Manager itself. For each credential it shows which workloads read it, gives an ordered rotation plan, and grades every consumer from A to D on proof that it runs the new version. The old version is retired only when every consumer is proven. Secret values never reach the dashboard, status, events or logs.
 
 | Repo | What it is |
 | --- | --- |
